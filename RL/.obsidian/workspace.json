@@ -1,0 +1,218 @@
+{
+  "main": {
+    "id": "70e5232de4523910",
+    "type": "split",
+    "children": [
+      {
+        "id": "931a91ec0cfa204a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5b4f034812840f67",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Solver/克雷洛夫矩阵与 Arnoldi 的数学底层逻辑.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "克雷洛夫矩阵与 Arnoldi 的数学底层逻辑"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "7c4ddc029131b2d1",
+    "type": "split",
+    "children": [
+      {
+        "id": "573cfefe66c7ee34",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "149466f16949db8f",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "02ed3d89e66452c7",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "f4bef37260e73f3e",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 256.5
+  },
+  "right": {
+    "id": "fa74dff4be563026",
+    "type": "split",
+    "children": [
+      {
+        "id": "d2dfb1af0e500c23",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6793d22a40db42d3",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "yaml/Yaml.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Yaml 的反向链接列表"
+            }
+          },
+          {
+            "id": "3ca5c578cc05964a",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "yaml/Yaml.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Yaml 的出链列表"
+            }
+          },
+          {
+            "id": "4a8aaf5027ac27ef",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "fa6e6139aa35a095",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "5a041595ce969f0d",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "yaml/Yaml.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Yaml 的大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "149466f16949db8f",
+  "lastOpenFiles": [
+    "Solver/Germs.md",
+    "Solver/克雷洛夫矩阵与 Arnoldi 的数学底层逻辑.md",
+    "强化学习/RL基本概念.md",
+    "未命名 1.md",
+    "Solver",
+    "强化学习/神经网络.md",
+    "NCslover/ai4ncs.md",
+    "强化学习/PPO.md",
+    "Pasted image 20260624144232.png",
+    "强化学习/目标函数.md",
+    "强化学习/自动微分.md",
+    "Pasted image 20260617134527.png",
+    "Pasted image 20260617134339.png",
+    "Pasted image 20260617132851.png",
+    "Pasted image 20260617132821.png",
+    "Pasted image 20260617104015.png",
+    "Pasted image 20260617095632.png",
+    "Pasted image 20260617095006.png",
+    "Pasted image 20260617093455.png",
+    "Pasted image 20260616110034.png",
+    "NCslover",
+    "yaml/Yaml.md",
+    "强化学习",
+    "yaml",
+    "未命名.base",
+    "未命名 1.canvas",
+    "未命名.canvas",
+    "创建链接.md",
+    "欢迎.md"
+  ]
+}
